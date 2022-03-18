@@ -1,6 +1,6 @@
 ## Week 1 & 2
 
-Missed this week. Wasn't aware at this point and Prof. Turner said we could skip, I believe.
+Missed these weeks. Wasn't aware at this point and Prof. Turner said we could skip, I believe. However, as a recap, at this point we had not worked much on code yet and mainly worked on branding, presentation, high-level planning, etc.
 
 ## Week 3
 
